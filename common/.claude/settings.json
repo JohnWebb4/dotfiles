@@ -4,11 +4,11 @@
     "rust-analyzer-lsp@claude-plugins-official": true,
     "clangd-lsp@claude-plugins-official": true
   },
-  "tui": "fullscreen",
-  "theme": "light-ansi",
   "sandbox": {
     "enabled": true,
-    "allowUnsandboxedCommands": false,
-    "autoAllowBashIfSandboxed": false
-  }
+    "autoAllowBashIfSandboxed": false,
+    "allowUnsandboxedCommands": false
+  },
+  "tui": "fullscreen",
+  "theme": "auto"
 }
